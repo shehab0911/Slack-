@@ -1,6 +1,6 @@
 # Slack AI Case Workflow
 
-Production-ready skeleton for a Slack-driven AI workflow.
+Skeleton for a Slack-driven AI workflow.
 
 ## Architecture overview
 
